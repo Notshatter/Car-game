@@ -1,0 +1,6 @@
+{
+  "name": "Street Legends",
+  "description": "A 3D open-world mobile racing game with realistic driving and drifting, AI traffic, street and circuit races, garage customization, dynamic day/night weather, and persistent player progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

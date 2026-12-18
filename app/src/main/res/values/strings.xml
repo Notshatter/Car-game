@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Street Legends</string>
+    <string name="tagline">OPEN WORLD RACING</string>
+    <string name="menu_play">PLAY</string>
+    <string name="menu_garage">GARAGE</string>
+    <string name="menu_world_map">WORLD MAP</string>
+    <string name="menu_races">RACES</string>
+    <string name="menu_shop">SHOP</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="hud_pause">Pause game</string>
+    <string name="hud_camera">Switch camera</string>
+    <string name="hud_nitro">Activate nitro</string>
+    <string name="hud_drift">Handbrake drift</string>
+    <string name="hud_steer_left">Steer left</string>
+    <string name="hud_steer_right">Steer right</string>
+    <string name="hud_throttle">Accelerate</string>
+    <string name="hud_brake">Brake and reverse</string>
+    <string name="hud_headlights">Toggle headlights</string>
+    <string name="hud_respawn">Reset car to road</string>
+    <string name="hud_daily_reward">Daily Reward</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_car_preview">3D car preview</string>
+    <string name="cd_map_canvas">Interactive world map</string>
+    <string name="cd_hero_bg">Street Legends city highway at dusk</string>
+    <string name="cd_garage_bg">Luxury tuning garage bay</string>
+    <string name="cd_coastal_banner">Coastal highway race banner</string>
+    <string name="cd_circuit_banner">Night racing circuit banner</string>
+    <string name="cd_minimap">Live GPS minimap</string>
+</resources>
